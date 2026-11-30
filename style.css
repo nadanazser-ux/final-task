@@ -1,0 +1,237 @@
+/* =========================================
+   ملف التنسيق: style.css
+   تكليف مادة تطبيقات الإنترنت والمنصات الإلكترونية
+   ========================================= */
+
+/* 1) إعدادات عامة للصفحة */
+* {
+    box-sizing: border-box;   /* يجعل حساب العرض أسهل (المحتوى + الحشوة + الحدود) */
+}
+
+body {
+    margin: 0;
+    font-family: "Cairo", Tahoma, Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.9;
+    color: #1f2937;
+    background-color: #eaf2fb;      /* لون الخلفية الافتراضي: أزرق فاتح هادئ */
+    transition: background-color 0.4s;  /* تغيير ناعم عند الضغط على زر اللون */
+}
+
+/* 2) رأس الصفحة (العنوان الرئيسي) */
+.page-header {
+    background-color: #174ea6;
+    color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+h1 {
+    margin: 0 auto;
+    max-width: 900px;
+    font-size: 32px;
+    line-height: 1.5;
+}
+
+/* 3) حاوية المحتوى: تجعل المحتوى في المنتصف وبعرض مناسب للقراءة */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 30px 20px 50px;
+}
+
+/* 4) البطاقات: كل قسم داخل بطاقة بيضاء */
+.card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    border-right: 6px solid #1a73e8;   /* خط أزرق على جهة اليمين (بداية الصفحة بالعربية) */
+    padding: 24px 28px;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* 5) العناوين */
+h2 {
+    margin-top: 0;
+    margin-bottom: 14px;
+    font-size: 26px;
+    color: #174ea6;
+}
+
+h3 {
+    font-size: 21px;
+    color: #174ea6;
+    margin-top: 24px;
+}
+
+/* 6) الفقرات والقوائم */
+p {
+    margin: 0 0 14px;
+}
+
+ul {
+    margin: 0;
+    padding-right: 24px;   /* مسافة من اليمين لأن الصفحة عربية */
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+/* 7) الصور */
+img {
+    display: block;
+    margin: 20px auto 0;
+    max-width: 100%;       /* تمنع الصورة من تجاوز عرض الشاشة */
+    height: auto;
+    padding: 12px;
+    background-color: #f5f7fa;
+    border: 1px solid #d5e0ee;
+    border-radius: 10px;
+}
+
+/* 8) الجدول */
+table {
+    width: 100%;
+    border-collapse: collapse;   /* يدمج حدود الخلايا */
+    margin: 16px 0;
+    border: 1px solid #c5d3e6;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #c5d3e6;
+}
+
+th {
+    background-color: #1a73e8;
+    color: #ffffff;
+}
+
+tr:nth-child(even) td {
+    background-color: #f3f7fc;   /* تلوين الصفوف الزوجية */
+}
+
+/* 9) أمثلة الأكواد */
+pre {
+    direction: ltr;          /* الأكواد تُكتب من اليسار لليمين */
+    text-align: left;
+    background-color: #1e293b;
+    color: #e2e8f0;
+    padding: 16px;
+    border-radius: 8px;
+    overflow-x: auto;        /* شريط تمرير أفقي إذا كان السطر طويلاً */
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+code {
+    font-family: Consolas, "Courier New", monospace;
+}
+
+/* 10) الروابط */
+a {
+    color: #1a73e8;
+    text-decoration: none;
+    word-break: break-word;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* 11) الأزرار */
+.buttons {
+    display: flex;
+    flex-wrap: wrap;        /* تنزل الأزرار لسطر جديد في الشاشات الصغيرة */
+    gap: 12px;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.btn {
+    font-family: inherit;
+    font-size: 18px;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 8px;
+    color: #ffffff;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-main {
+    background-color: #1a73e8;
+}
+
+.btn-main:hover {
+    background-color: #174ea6;
+}
+
+.btn-second {
+    background-color: #0f766e;
+}
+
+.btn-second:hover {
+    background-color: #0b5a54;
+}
+
+.btn:focus-visible {
+    outline: 3px solid #f59e0b;   /* إطار واضح عند التنقل بلوحة المفاتيح */
+    outline-offset: 2px;
+}
+
+/* 12) الرسالة الترحيبية (مخفية في البداية) */
+.welcome-message {
+    display: none;
+    background-color: #ffffff;
+    color: #174ea6;
+    border: 2px solid #1a73e8;
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin-bottom: 24px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* هذه الفئة يضيفها ملف الجافاسكربت لإظهار الرسالة */
+.welcome-message.show {
+    display: block;
+}
+
+/* 13) التجاوب مع الشاشات الصغيرة (الهاتف) */
+@media (max-width: 600px) {
+    body {
+        font-size: 16px;
+    }
+
+    .page-header {
+        padding: 28px 16px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    .container {
+        padding: 20px 12px 40px;
+    }
+
+    .card {
+        padding: 18px 16px;
+    }
+
+    th, td {
+        padding: 8px 6px;
+        font-size: 15px;
+    }
+
+    .btn {
+        width: 100%;     /* الأزرار بعرض الشاشة كاملاً في الهاتف */
+    }
+}
